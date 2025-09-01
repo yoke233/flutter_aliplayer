@@ -578,7 +578,7 @@ class _PlayerPageState extends State<PlayerPage> with WidgetsBindingObserver {
             SizedBox(
               height: 5.0,
             ),
-            OutlineButton(
+            OutlinedButton(
               shape: BeveledRectangleBorder(
                 side: BorderSide(
                   style: BorderStyle.solid,
@@ -626,7 +626,7 @@ class _PlayerPageState extends State<PlayerPage> with WidgetsBindingObserver {
             Wrap(
               direction: Axis.horizontal,
               children: [
-                OutlineButton(
+                OutlinedButton(
                   shape: BeveledRectangleBorder(
                     side: BorderSide(
                       style: BorderStyle.solid,
@@ -646,7 +646,7 @@ class _PlayerPageState extends State<PlayerPage> with WidgetsBindingObserver {
                 SizedBox(
                   width: 10.0,
                 ),
-                OutlineButton(
+                OutlinedButton(
                   shape: BeveledRectangleBorder(
                     side: BorderSide(
                       style: BorderStyle.solid,
