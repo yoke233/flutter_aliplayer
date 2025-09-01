@@ -101,7 +101,7 @@ class AliyunDownloadDialog extends Dialog {
                       mainAxisAlignment: MainAxisAlignment.spaceAround,
                       children: [
                         Expanded(
-                          child: RaisedButton(
+                          child: ElevatedButton(
                             child: Text("sts"),
                             onPressed: () {
                               _mCurrentModeType = ModeType.STS;
@@ -113,7 +113,7 @@ class AliyunDownloadDialog extends Dialog {
                           width: 5.0,
                         ),
                         Expanded(
-                          child: RaisedButton(
+                          child: ElevatedButton(
                             child: Text("auth"),
                             onPressed: () {
                               _mCurrentModeType = ModeType.AUTH;
@@ -125,7 +125,7 @@ class AliyunDownloadDialog extends Dialog {
                           width: 5.0,
                         ),
                         Expanded(
-                          child: RaisedButton(
+                          child: ElevatedButton(
                             child: Text("add"),
                             onPressed: () {
                               if (_selectedIndex >= 0 && onItemAdd != null) {
@@ -153,7 +153,7 @@ class AliyunDownloadDialog extends Dialog {
                           width: 5.0,
                         ),
                         Expanded(
-                          child: RaisedButton(
+                          child: ElevatedButton(
                             child: Text("Close"),
                             onPressed: () {
                               onClose();

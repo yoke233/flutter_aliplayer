@@ -20,7 +20,7 @@ class AliyunSegment extends StatelessWidget {
                 i,
                 Expanded(
                     child: i == selIdx
-                        ? FlatButton(
+                        ? TextButton(
                             color: Theme.of(context).accentColor,
                             textColor: Theme.of(context).canvasColor,
                             shape: RoundedRectangleBorder(),
@@ -30,7 +30,7 @@ class AliyunSegment extends StatelessWidget {
                               maxLines: 1,
                               overflow: TextOverflow.ellipsis,
                             ))
-                        : OutlineButton(
+                        : OutlinedButton(
                             color: Theme.of(context).accentColor,
                             textColor: Theme.of(context).accentColor,
                             shape: RoundedRectangleBorder(),

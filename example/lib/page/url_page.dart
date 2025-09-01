@@ -55,7 +55,7 @@ class _UrlPageState extends State<UrlPage> {
             ),
             keyboardType: TextInputType.number,
           ),
-          RaisedButton(
+          ElevatedButton(
             child: Text("开始播放"),
             onPressed: () {
               if (_inPushing == true) {
